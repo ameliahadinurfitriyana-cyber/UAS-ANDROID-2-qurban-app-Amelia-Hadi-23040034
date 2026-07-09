@@ -64,35 +64,33 @@ Aplikasi juga menyediakan halaman administrator untuk mengelola data pengguna, t
 
 # 📱 Tampilan Aplikasi
 
-## Splash Screen
+## 📸 Screenshots
 
-<p align="center">
-<img src="screenshots/splash.png" width="220">
-</p>
+<table align="center">
+<tr>
+<td align="center"><b>Splash Screen</b></td>
+<td align="center"><b>Login</b></td>
+<td align="center"><b>Dashboard</b></td>
+</tr>
 
-## Login
+<tr>
+<td><img src="https://github.com/user-attachments/assets/0c254810-2d27-417f-868e-c997ecea49da" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/2a765c0b-7abb-40d8-be43-9c1b13470970" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/e39780be-9a36-49aa-bc14-b92c8afc2da6" width="230"/></td>
+</tr>
 
-<p align="center">
-<img src="screenshots/login.png" width="220">
-</p>
+<tr>
+<td align="center"><b>Riwayat</b></td>
+<td align="center"><b>Profil</b></td>
+<td align="center"><b>User</b></td>
+</tr>
 
-## Dashboard
-
-<p align="center">
-<img src="screenshots/dashboard.png" width="220">
-</p>
-
-## Riwayat
-
-<p align="center">
-<img src="screenshots/history.png" width="220">
-</p>
-
-## Profile
-
-<p align="center">
-<img src="screenshots/profile.png" width="220">
-</p>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/084c2dcb-a12d-4477-9dd9-20ff90397fc7" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/0ae29bbf-3e37-418c-afb5-8110013fc874" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/3a16ed2b-9846-4cc8-ae37-077403e1152b" width="230"/></td>
+</tr>
+</table>
 
 > **Catatan:** Ganti gambar di atas dengan screenshot aplikasi Anda.
 
@@ -314,19 +312,31 @@ Lalu tampilkan screenshot dalam bentuk tabel:
 ```markdown
 ## 📸 Screenshots
 
-| Splash | Login | Dashboard |
-|---------|-------|-----------|
-| <img width="623" height="298" alt="image" src="https://github.com/user-attachments/assets/0c254810-2d27-417f-868e-c997ecea49da" />
- | <img width="750" height="855" alt="image" src="https://github.com/user-attachments/assets/2a765c0b-7abb-40d8-be43-9c1b13470970" />
- | <img width="634" height="1350" alt="image" src="https://github.com/user-attachments/assets/e39780be-9a36-49aa-bc14-b92c8afc2da6" />
-> |
+<table align="center">
+<tr>
+<td align="center"><b>Splash Screen</b></td>
+<td align="center"><b>Login</b></td>
+<td align="center"><b>Dashboard</b></td>
+</tr>
 
-| Riwayat | Profil | User |
-|----------|--------|-------|
-| <img width="975" height="1112" alt="image" src="https://github.com/user-attachments/assets/084c2dcb-a12d-4477-9dd9-20ff90397fc7" />
- | <img width="975" height="1112" alt="image" src="https://github.com/user-attachments/assets/0ae29bbf-3e37-418c-afb5-8110013fc874" />
- | <img width="639" height="1350" alt="image" src="https://github.com/user-attachments/assets/3a16ed2b-9846-4cc8-ae37-077403e1152b" />
- |
+<tr>
+<td><img src="https://github.com/user-attachments/assets/0c254810-2d27-417f-868e-c997ecea49da" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/2a765c0b-7abb-40d8-be43-9c1b13470970" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/e39780be-9a36-49aa-bc14-b92c8afc2da6" width="230"/></td>
+</tr>
+
+<tr>
+<td align="center"><b>Riwayat</b></td>
+<td align="center"><b>Profil</b></td>
+<td align="center"><b>User</b></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/user-attachments/assets/084c2dcb-a12d-4477-9dd9-20ff90397fc7" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/0ae29bbf-3e37-418c-afb5-8110013fc874" width="230"/></td>
+<td><img src="https://github.com/user-attachments/assets/3a16ed2b-9846-4cc8-ae37-077403e1152b" width="230"/></td>
+</tr>
+</table>
 ```
 
 README seperti ini memberikan tampilan yang modern, profesional, dan menarik ketika dilihat di GitHub.

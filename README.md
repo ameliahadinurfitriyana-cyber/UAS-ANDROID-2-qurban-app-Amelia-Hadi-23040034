@@ -307,33 +307,6 @@ Tambahkan banner di bagian paling atas, misalnya:
 </p>
 ```
 
-Lalu tampilkan screenshot dalam bentuk tabel:
-
-```markdown
-## 📸 Screenshots
-
-<table align="center">
-<tr>
-<td align="center"><b>Splash Screen</b></td>
-<td align="center"><b>Login</b></td>
-<td align="center"><b>Dashboard</b></td>
-</tr>
-
-<tr>
-<td><img src="https://github.com/user-attachments/assets/0c254810-2d27-417f-868e-c997ecea49da" width="230"/></td>
-<td><img src="https://github.com/user-attachments/assets/2a765c0b-7abb-40d8-be43-9c1b13470970" width="230"/></td>
-<td><img src="https://github.com/user-attachments/assets/e39780be-9a36-49aa-bc14-b92c8afc2da6" width="230"/></td>
-</tr>
-
-<tr>
-<td align="center"><b>Riwayat</b></td>
-<td align="center"><b>Profil</b></td>
-<td align="center"><b>User</b></td>
-</tr>
-
-<tr>
-<td><img src="https://github.com/user-attachments/assets/084c2dcb-a12d-4477-9dd9-20ff90397fc7" width="230"/></td>
-<td><img src="https://github.com/user-attachments/assets/0ae29bbf-3e37-418c-afb5-8110013fc874" width="230"/></td>
 <td><img src="https://github.com/user-attachments/assets/3a16ed2b-9846-4cc8-ae37-077403e1152b" width="230"/></td>
 </tr>
 </table>
